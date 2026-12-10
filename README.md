@@ -1,4 +1,4 @@
-<h1><img src="profile-banner.png" alt="Rajesh Praharaj. Product leader and open-source AI builder." width="100%"></h1>
+<h1><img src="https://raw.githubusercontent.com/rpraharaj/rpraharaj/92f8cf9bcb60f6dbcf869aaa05616a05b7a56781/profile-banner.png" alt="Rajesh Praharaj. Product leader and open-source AI builder." width="100%"></h1>
 
 I lead cross-functional product teams and build open-source tools for AI-assisted software delivery. My projects help engineers map unfamiliar systems, plan and implement changes, and verify the results.
 
