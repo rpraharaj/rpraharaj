@@ -1,6 +1,6 @@
 <h1><img src="profile-banner.png" alt="Rajesh Praharaj. Telecom product leader and open-source AI builder." width="100%"></h1>
 
-I lead cross-functional telecom product teams and build open-source tools for software delivery. My projects help engineers map unfamiliar systems, guide changes with AI agents, and verify the results.
+I lead cross-functional telecom product teams and build open-source agent skills for Codex and Claude Code. My projects help engineers map unfamiliar systems, use AI agents throughout software delivery, and verify the results.
 
 [Website](https://rajeshpraharaj.com/) · [LinkedIn](https://www.linkedin.com/in/rajeshpraharaj/) · [Contact](https://rajeshpraharaj.com/contact/)
 
