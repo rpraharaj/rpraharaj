@@ -1,15 +1,19 @@
-# Rajesh Praharaj
+<h1><img src="profile-banner.png" alt="Rajesh Praharaj. Telecom product leader and open-source AI builder." width="100%"></h1>
 
-I lead telecom product teams and build open-source AI tools for software delivery.
+I lead cross-functional telecom product teams and build open-source tools for software delivery. My projects help engineers map unfamiliar systems, guide changes with AI agents, and verify the results.
 
-## Start here
+[Website](https://rajeshpraharaj.com/) · [LinkedIn](https://www.linkedin.com/in/rajeshpraharaj/) · [Contact](https://rajeshpraharaj.com/contact/)
 
-- [Forward Deployed Engineer](https://github.com/rpraharaj/forward-deployed-engineer) — Map an unfamiliar codebase and leave a working guide your team can verify.
-- [AI SDLC](https://github.com/rpraharaj/ai-sdlc) — Set up a repository for agent-assisted delivery, from requirements through verification and release.
-- [Context Builder](https://github.com/rpraharaj/context-builder) — Build a cited repository map and a compact AGENTS.md from code and verified commands.
+## Selected work
 
-## Open-source contributions
+| Project | What you can see |
+| --- | --- |
+| **[Forward Deployed Engineer](https://github.com/rpraharaj/forward-deployed-engineer)** | Agent playbooks for codebase onboarding, integration, and handoff. [Read a real Codex working guide](https://github.com/rpraharaj/forward-deployed-engineer/blob/main/eval/portability-trials/codex-2026-10-27/existing-working-guide/.fde/02-system-map.md) · [Release](https://github.com/rpraharaj/forward-deployed-engineer/releases/latest) |
+| **[AI SDLC](https://github.com/rpraharaj/ai-sdlc)** | Repository workflows for AI-assisted delivery, from requirements through verification and release. [Interactive guide](https://rpraharaj.github.io/ai-sdlc/guide.html) · [Release](https://github.com/rpraharaj/ai-sdlc/releases/latest) |
+| **[Context Builder](https://github.com/rpraharaj/context-builder)** | An evidence-backed codebase map and a compact `AGENTS.md`. [Run the Python CLI example](https://github.com/rpraharaj/context-builder/blob/main/docs/example-python-cli.md) |
+| **[SplitBill](https://github.com/rpraharaj/splitbill)** | A browser-based app for group expenses and settlements. [Try the live app](https://hisab.rajeshpraharaj.com/) |
 
-- [Apache SedonaDB](https://github.com/apache/sedona-db/pull/1638) — Documented how spatial joins handle points on shared polygon boundaries, with a query that flags missing and ambiguous matches.
+## Upstream contribution
 
-[Website](https://rajeshpraharaj.com/) · [LinkedIn](https://www.linkedin.com/in/rajeshpraharaj/)
+**[Apache SedonaDB · PR #1638](https://github.com/apache/sedona-db/pull/1638)** · Merged  
+I documented how spatial joins handle points on shared polygon boundaries and added an example query that flags missing or ambiguous matches.
