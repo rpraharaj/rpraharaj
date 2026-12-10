@@ -1,6 +1,6 @@
-<h1><img src="profile-banner.png" alt="Rajesh Praharaj. Telecom product leader and open-source AI builder." width="100%"></h1>
+<h1><img src="profile-banner.png" alt="Rajesh Praharaj. Product leader and open-source AI builder." width="100%"></h1>
 
-I lead cross-functional telecom product teams and build open-source agent skills for Codex and Claude Code. My projects help engineers map unfamiliar systems, use AI agents throughout software delivery, and verify the results.
+I lead cross-functional product teams and build open-source tools for AI-assisted software delivery. My projects help engineers map unfamiliar systems, plan and implement changes, and verify the results.
 
 [Website](https://rajeshpraharaj.com/) · [LinkedIn](https://www.linkedin.com/in/rajeshpraharaj/) · [Contact](https://rajeshpraharaj.com/contact/)
 
@@ -8,7 +8,7 @@ I lead cross-functional telecom product teams and build open-source agent skills
 
 | Project | What you can see |
 | --- | --- |
-| **[Forward Deployed Engineer](https://github.com/rpraharaj/forward-deployed-engineer)** | Agent playbooks for codebase onboarding, integration, and handoff. [Read a real Codex working guide](https://github.com/rpraharaj/forward-deployed-engineer/blob/main/eval/portability-trials/codex-2026-10-27/existing-working-guide/.fde/02-system-map.md) · [Release](https://github.com/rpraharaj/forward-deployed-engineer/releases/latest) |
+| **[Forward Deployed Engineer](https://github.com/rpraharaj/forward-deployed-engineer)** | Agent playbooks for codebase onboarding, integration, and handoff. [Read an example working guide](https://github.com/rpraharaj/forward-deployed-engineer/blob/main/eval/portability-trials/codex-2026-10-27/existing-working-guide/.fde/02-system-map.md) · [Release](https://github.com/rpraharaj/forward-deployed-engineer/releases/latest) |
 | **[AI SDLC](https://github.com/rpraharaj/ai-sdlc)** | Repository workflows for AI-assisted delivery, from requirements through verification and release. [Interactive guide](https://rpraharaj.github.io/ai-sdlc/guide.html) · [Release](https://github.com/rpraharaj/ai-sdlc/releases/latest) |
 | **[Context Builder](https://github.com/rpraharaj/context-builder)** | An evidence-backed codebase map and a compact `AGENTS.md`. [Run the Python CLI example](https://github.com/rpraharaj/context-builder/blob/main/docs/example-python-cli.md) |
 | **[SplitBill](https://github.com/rpraharaj/splitbill)** | A browser-based app for group expenses and settlements. [Try the live app](https://hisab.rajeshpraharaj.com/) |
